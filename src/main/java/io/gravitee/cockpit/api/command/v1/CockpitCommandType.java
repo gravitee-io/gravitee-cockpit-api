@@ -20,6 +20,7 @@ package io.gravitee.cockpit.api.command.v1;
  * @author GraviteeSource Team
  */
 public enum CockpitCommandType {
+  AI_HUB,
   BRIDGE,
   SCORING_REQUEST,
   SCORING_RESPONSE,
