@@ -17,6 +17,8 @@ package io.gravitee.cockpit.api.command.websocket;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import io.gravitee.cockpit.api.command.v1.CockpitCommandType;
+import io.gravitee.cockpit.api.command.v1.aihub.AiHubCommand;
+import io.gravitee.cockpit.api.command.v1.aihub.AiHubReply;
 import io.gravitee.cockpit.api.command.v1.newtai.elgen.ELCommand;
 import io.gravitee.cockpit.api.command.v1.newtai.elgen.ELGenFeedbackCommand;
 import io.gravitee.cockpit.api.command.v1.newtai.elgen.ELReply;
@@ -226,6 +228,7 @@ public class CockpitExchangeSerDe extends DefaultExchangeSerDe {
       CockpitCommandType.DELETE_TARGET_TOKEN.name(),
       DeleteTargetTokenCommand.class
     );
+    COMMAND_TYPES.put(CockpitCommandType.AI_HUB.name(), AiHubCommand.class);
     COMMAND_TYPES.put(CockpitCommandType.EL.name(), ELCommand.class);
     COMMAND_TYPES.put(
       CockpitCommandType.EL_GEN_FEEDBACK.name(),
@@ -403,6 +406,7 @@ public class CockpitExchangeSerDe extends DefaultExchangeSerDe {
       CockpitCommandType.DELETE_TARGET_TOKEN.name(),
       DeleteTargetTokenReply.class
     );
+    REPLY_TYPES.put(CockpitCommandType.AI_HUB.name(), AiHubReply.class);
     REPLY_TYPES.put(CockpitCommandType.EL.name(), ELReply.class);
     REPLY_TYPES.put(
       CockpitCommandType.EL_GEN_FEEDBACK.name(),
