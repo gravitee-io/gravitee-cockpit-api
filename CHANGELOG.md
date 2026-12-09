@@ -1,3 +1,10 @@
+# [4.2.0](https://github.com/gravitee-io/gravitee-cockpit-api/compare/4.1.0...4.2.0) (2026-12-09)
+
+
+### Features
+
+* add the AI_HUB command bootstrapping an AI Hub environment ([f73dc0c](https://github.com/gravitee-io/gravitee-cockpit-api/commit/f73dc0cd3fc99216e7c896bf05679eb101dd99bc))
+
 # [4.1.0](https://github.com/gravitee-io/gravitee-cockpit-api/compare/4.0.0...4.1.0) (2026-11-06)
 
 
