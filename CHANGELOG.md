@@ -1,3 +1,22 @@
+# [5.0.0-alpha.1](https://github.com/gravitee-io/gravitee-cockpit-api/compare/4.2.0...5.0.0-alpha.1) (2026-12-11)
+
+
+### Features
+
+* **deps:** upgrade gravitee-bom and gravitee-node to 10.0.0 ([3bb0709](https://github.com/gravitee-io/gravitee-cockpit-api/commit/3bb070906b8da6b9f5f0067e12f052ac8b3a0b79))
+* **deps:** upgrade gravitee-exchange to 4.0.0 ([023d619](https://github.com/gravitee-io/gravitee-cockpit-api/commit/023d6195d823db50c4ba66c05457dd830578a4a4))
+
+
+### BREAKING CHANGES
+
+* **deps:** gravitee-exchange 4 runs on Vert.x 5.2 and gravitee-node 10.
+
+https://gravitee.atlassian.net/browse/APIM-15551
+* **deps:** gravitee-bom 10 brings Vert.x 5.2, Spring 7.1 and Spring Security 7.2.
+gravitee-parent 25 compiles to Java 25: Java 25 is now required.
+
+https://gravitee.atlassian.net/browse/APIM-15551
+
 # [4.2.0](https://github.com/gravitee-io/gravitee-cockpit-api/compare/4.1.0...4.2.0) (2026-12-09)
 
 
